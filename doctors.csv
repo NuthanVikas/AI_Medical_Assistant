@@ -1,0 +1,10 @@
+doctor_id,doctor_name,specialization,clinic_name,available,location,consultation_fee,contact,available_date,time_slot
+1001,John Doe,General Physician,City Health Clinic,True,Downtown,75,555-1011,2025-10-24,09:00 AM
+1002,Sarah Wilson,Dentist,SmileCare Dental,True,Midtown,90,555-1012,2025-10-24,11:00 AM
+1003,Robert Martinez,Cardiologist,HeartWell Center,True,Uptown,120,555-1013,2025-10-24,10:00 AM
+1004,Emily Johnson,Dermatologist,SkinGlow Clinic,False,Downtown,95,555-1014,2025-10-24,02:00 PM
+1005,Daniel Miller,Neurologist,NeuroLife Hospital,True,Suburb,110,555-1015,2025-10-24,04:00 PM
+1006,Lisa Brown,Pediatrician,HealthyKids Clinic,True,Midtown,85,555-1016,2025-10-24,01:00 PM
+1007,Michael Green,Orthopedic,JointCare Hospital,True,Uptown,115,555-1017,2025-10-24,03:00 PM
+
+

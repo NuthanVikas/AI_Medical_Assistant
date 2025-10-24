@@ -1,0 +1,351 @@
+.app-shell {
+  max-width: 960px;
+  width: calc(100% - 3rem);
+  margin: 3rem auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  padding: 2.5rem;
+  box-shadow: 0 25px 60px -20px rgba(16, 42, 67, 0.25);
+  backdrop-filter: blur(6px);
+}
+
+.app-header {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.header-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #2196f3 0%, #6ec6ff 100%);
+  color: #fff;
+  font-size: 2rem;
+  box-shadow: 0 15px 30px -12px rgba(33, 150, 243, 0.7);
+}
+
+.app-header h1 {
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.header-subtitle {
+  color: #3a5068;
+  font-size: 0.95rem;
+}
+
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.symptom-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.symptom-form label {
+  font-weight: 600;
+  color: #103a63;
+}
+
+.symptom-form textarea {
+  resize: vertical;
+  padding: 1.2rem;
+  border-radius: 18px;
+  border: 1px solid #c8e1ff;
+  outline: none;
+  font-size: 1rem;
+  color: #103a63;
+  background: rgba(255, 255, 255, 0.9);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  min-height: 160px;
+}
+
+.symptom-form textarea:focus {
+  border-color: #2196f3;
+  box-shadow: 0 0 0 4px rgba(33, 150, 243, 0.15);
+}
+
+.submit-button {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #2196f3 0%, #47b5ff 100%);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  box-shadow: 0 15px 30px -18px rgba(33, 150, 243, 0.8);
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  box-shadow: none;
+}
+
+.submit-button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px -16px rgba(33, 150, 243, 0.9);
+}
+
+.loading-state {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.4rem;
+  border-radius: 18px;
+  background: rgba(33, 150, 243, 0.08);
+  color: #0f4d86;
+  font-weight: 500;
+}
+
+.spinner {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 4px solid rgba(33, 150, 243, 0.25);
+  border-top-color: #2196f3;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.4rem;
+  border-radius: 18px;
+  background: rgba(220, 53, 69, 0.12);
+  color: #9c1a25;
+  border: 1px solid rgba(220, 53, 69, 0.25);
+}
+
+.result-card {
+  background: linear-gradient(145deg, rgba(107, 141, 144, 0.96), rgba(251, 251, 252, 0.9));
+  border-radius: 24px;
+  padding: 1.8rem;
+  border: 1px solid rgba(101, 176, 255, 0.2);
+  box-shadow: 0 18px 45px -28px rgba(16, 42, 67, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.result-item {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+.icon-circle.specialist {
+  background: linear-gradient(135deg, #42a5f5 0%, #7ecbff 100%);
+}
+
+.icon-circle.diagnosis {
+  background: linear-gradient(135deg, #2fb8ad 0%, #70e4d8 100%);
+}
+
+.icon-circle.advice {
+  background: linear-gradient(135deg, #f6a700 0%, #ffd76f 100%);
+}
+
+.result-item h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.35rem;
+  color: #0f2b46;
+}
+
+.result-item p {
+  color: #35516d;
+  line-height: 1.55;
+}
+
+.book-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: transparent;
+  border: 1px solid #4ea7f4;
+  color: #0f4d86;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.book-button:hover {
+  background: rgba(33, 150, 243, 0.12);
+  transform: translateY(-1px);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 22, 38, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 50;
+}
+
+.modal {
+  position: relative;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 2.25rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 25px 60px -20px rgba(15, 34, 57, 0.4);
+}
+
+.close-button {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  border: none;
+  background: rgba(241, 246, 255, 0.8);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: #0f4d86;
+}
+
+.modal h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.modal-subtitle {
+  color: #476180;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.booking-form input {
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 1px solid #c8e1ff;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-form input:focus {
+  border-color: #2196f3;
+  box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.18);
+  outline: none;
+}
+
+.confirmation {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.9rem 1rem;
+  align-items: center;
+  background: rgba(76, 175, 80, 0.12);
+  border: 1px solid rgba(76, 175, 80, 0.25);
+  padding: 1.5rem;
+  border-radius: 18px;
+  color: #1e6d34;
+}
+
+.confirmation svg {
+  font-size: 1.8rem;
+}
+
+.confirmation h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.close-after-confirm {
+  grid-column: 1 / -1;
+  justify-self: end;
+  margin-top: 0.6rem;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    margin: 1.5rem auto;
+    padding: 1.75rem;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 1.8rem;
+  }
+
+  .result-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .icon-circle {
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    width: calc(100% - 2rem);
+    padding: 1.5rem;
+  }
+
+  .submit-button,
+  .book-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .modal {
+    padding: 1.75rem;
+  }
+}
